@@ -488,7 +488,7 @@ const BRANDS = [
   { name:'唐农', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=Donner+VIVA', tmall:'https://search.tmall.com/search.aspx?q=Donner+VIVA', official:'https://www.donnermusic.com/zh-CN' }, latest:'VIVA 智能无弦吉他 8.6上市，碳膜触控指板+7×7 RGB灯阵+20W双分频扬声器+12轨乐队模式，¥1999（一人乐队场景）' },
   // —— 2026-08-25 新增：Fostex（森海MOMENTUM真无线5代+Fostex T50RP-BT补录）——
   { name:'Fostex', tag:'intl', country:'日本', links:{ jd:'https://search.jd.com/Search?keyword=Fostex+耳机', tmall:'https://search.tmall.com/search.aspx?q=Fostex+耳机', amazon:'https://www.amazon.cn/s?k=Fostex+headphone', official:'https://www.fostex.jp/' }, latest:'T50RP-BT 无线平板振膜耳机 8.20发布（RP系列50年首款无线+第四代RP驱动单元+aptX Lossless+24bit/96kHz+USB-C收发器20ms低延迟+48h续航+342g+可插拔麦克风，开放价格，8月下旬出货）' },
-  { name:'小米', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=小米+音箱', tmall:'https://search.tmall.com/search.aspx?q=小米+蓝牙音箱', official:'https://home.mi.com/' }, latest:'REDMI 首款耳夹式耳机 Clip Neo 10.27 发布 ¥399、现已正式开售（国补 ¥359.15 起：C 桥耳夹+12mm 双磁动圈+单耳 5.3g+澎湃智联+单次 7h/含盒 32h）+ REDMI Buds 8S 9.22 开售 ¥229（半入耳降噪较上代提升70%+LHDC 5.0+4.2g）+ 磁吸蓝牙音箱磁吸版 8.12推出 ¥199/众筹¥132 + 首款耳夹式耳机 5.21发布 ¥799' },
+  { name:'小米', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=小米+音箱', tmall:'https://search.tmall.com/search.aspx?q=小米+蓝牙音箱', official:'https://home.mi.com/' }, latest:'蓝牙音箱 Max 12.8 全渠道开售 首发 ¥1199/零售 ¥1499（150W三单元+幻彩灯光+IP68+28h）+ REDMI 首款耳夹式耳机 Clip Neo 10.27 发布 ¥399、现已正式开售（国补 ¥359.15 起：C 桥耳夹+12mm 双磁动圈+单耳 5.3g+澎湃智联+单次 7h/含盒 32h）+ REDMI Buds 8S 9.22 开售 ¥229（半入耳降噪较上代提升70%+LHDC 5.0+4.2g）+ 磁吸蓝牙音箱磁吸版 8.12推出 ¥199/众筹¥132 + 首款耳夹式耳机 5.21发布 ¥799' },
   // —— 2026-08-14 新增：恩雅（智能乐器）——
   { name:'恩雅', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=恩雅+赛博吉他', tmall:'https://search.tmall.com/search.aspx?q=恩雅+赛博吉他', official:'https://www.enya-music.com/' }, latest:'口袋赛博吉他（山姆特供版）8.13独家进驻山姆会员商店' },
   // —— 2026-09-14 新增：安克（×飞书AI会议耳机）——
@@ -677,6 +677,13 @@ const PRICE_SEARCH = {
 const PUSH_NEWS = [
   // 仅收录已落地音频新品（非促销/传闻/未发布），不限品牌，按时间从新到旧排序
   // 链接优先级：官网/公众号 > 软文 > 媒体资讯（须带图或视频，不要纯文字版）
+
+  // —— 12.8 09:30 新增1条（12.8 全渠道正式开售，由 NEWS 升级建卡）：小米蓝牙音箱 Max 首发 ¥1199 ——
+  { date:'2026-12-08', brand:'小米', type:'new', cat:'speaker',
+    title:'小米蓝牙音箱 Max 全渠道开售 ¥1199：150W三单元（90W低音+双30W高音）+3D幻彩灯光+IP68+28h续航',
+    desc:'小米 12/8 全渠道（小米商城/京东/天猫/抖音/拼多多/小米之家）正式开售 Xiaomi 蓝牙音箱 Max，首发到手价 ¥1199、建议零售价 ¥1499（此前 12.1 预售、按未开售口径仅记 NEWS，今日开售落地升级建卡）：声学架构换代，总功率由 Pro 的 50W 跃升至 150W，1 颗 90W 大尺寸独立低音单元+2 颗 30W 高音单元三单元三分频、频响下探至 40Hz，保留一键 Bass 低音增强按键；机身两侧「时光隧道」式 3D 幻彩灯光+底部新增氛围灯环，支持鼓点/水波/常亮 3 种灯效随音乐律动，背面幻彩触控条滑动无级自定义灯光颜色（单色/双色切换）；蓝牙 6.0+NFC 一触即连+新增 Type-C 有线音频输入（可直连电脑/播放器），支持 Auracast 互联最多 100 台兼容小米音箱实现音乐灯光同步、并支持 2 台 TWS 配对作左右声道；内置 9700mAh 电池最长约 28h 续航（开灯效约 7h），支持最高 60W 充电+15W 反向充电可作应急电源；IP68 防尘防水+耐磨编织网布+底部减震软胶+疏水涂层，活力橙+神秘黑撞色，约 2.7kg。',
+    link:'https://www.163.com/dy/article/LDK63G70051191D6.html',
+    img:'https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1208%2Ff0f320baj00tppb6t00aod000go00avg.jpg', scene:true },
 
   // —— 12.5 20:35 新增2条（12.5 京东开售/上架）：NOTHING CMF Buds 2a 真无线降噪耳机 ¥299 + 飞傲 BTR19 便携蓝牙解码耳放 ¥1999 ——
   { date:'2026-12-05', brand:'CMF', type:'new', cat:'headphone',
@@ -1757,6 +1764,8 @@ const PUSH_NEWS = [
 
 /* ===== 完整动态列表 ===== */
 const NEWS = [
+  { date:'2026-12-08', brand:'小米', type:'new', text:'（12.8 网易/腾讯网/微信多源报道·小米商城/京东/天猫/抖音/拼多多/小米之家全渠道正式开售，首发到手 ¥1199、建议零售 ¥1499，已落地并升级建卡，替换 12.1 未开售口径简讯）小米蓝牙音箱 Max：150W 旗舰音效（1×90W 低音+2×30W 高音三单元三分频）+低音一键增强，两侧 3D 幻彩灯光/底部氛围灯环（鼓点·水波·常亮）+背面幻彩触控条滑动调色，蓝牙 6.0+NFC 一触即连+Type-C 有线输入+Auracast 互联≤100 台+2 台 TWS 立体声，9700mAh 约 28h 续航（开灯约 7h）+60W 充电/15W 反向充电+IP68，活力橙+神秘黑撞色约 2.7kg', link:'https://www.163.com/dy/article/LDK63G70051191D6.html' },
+  { date:'2026-12-07', brand:'Luxsin', type:'new', text:'（12.7 海外开售·Eversolo 姐妹品牌，IntoTheHifi/StereoNET/HiFi Pig 多源报道·$1169/£1099/€1169 已通过零售商开售，海外桌面 HiFi 新品无国行渠道，按口径仅记 NEWS 不建卡不入 BRANDS）Luxsin B9 桌面 R-2R DAC/耳放/前级一体机：品牌首款桌面 R-2R（384 颗精密电阻四差分路径+FPGA 控制），USB-B/USB-C/I2S（PCM 768kHz+DSD512）+同轴/光纤/蓝牙，模拟旁通或 ES9821 ADC 进 DSP；全平衡分立 A/AB 耳放 6060mW@16Ω（4-pin XLR/4.4mm/6.35mm 自动测阻配增益），20 颗 OMRON 继电器 R-2R 音量 0.1dB 步进，4 英寸触摸屏+磁吸可拆蓝牙旋钮 BC1，3000+ 机型 HP-EQ+自然语言 AI EQ，双 RCA 低音炮输出', link:'https://www.intothehifi.com/blogs/news-desk/luxsins-1-169-b9-is-the-brands-first-desktop-r-2r-dac' },
   { date:'2026-12-07', brand:'秦朝音响', type:'new', text:'（12.7 影音中国报道·南宁国际视听展期间举行新品发布会正式发布，价格已公布 ¥13800 起但未明确电商开售日、无干净官网产品图，按口径仅记不建卡不入 BRANDS）秦朝音响 骏8 三分频三单元落地音箱：28mm 纯铍振膜高音+5 英寸碳纤维复合振膜纯中音+8 英寸碳纤维复合振膜低音（75mm 大音圈），俄罗斯层压海洋板+中纤板复合箱体控制谐振；蓝色哑光/蓝色钢琴漆/木纹哑光/黑色木纹钢琴漆四款外观，售价分别 ¥13800/¥14800/¥14800/¥16800；搭配秦朝 QM2025 全平衡前级（内置再生电源）+ QC1500 单声道后级（AB 类 500W/8Ω）现场演示', link:'https://m.hdavchina.com/show.php?contentid=50442' },
   { date:'2026-12-05', brand:'Skylrk', type:'new', text:'（12.5 IT之家/腾讯新闻双源报道·比伯旗下音频品牌 Skylrk 首批产品将于当地时间 12.6 在美国 Target 上架，属美国区域上市+名人周边品牌、无干净官网产品图，按口径仅记不建卡不入 BRANDS）Skylrk 首批音频产品：USB-C 有线耳机 $25（约¥167，Frog 绿/Paper 米白/Pastel 粉/Lake 蓝四色，内置麦克风+线控按键、不支持 ANC，无需充电配对），另有两款水滴状蓝牙音箱 $99/$199（约¥661/¥1329，支持 Auracast 多设备同步广播）及磁吸移动电源 $60', link:'https://news.qq.com/rain/a/20261205A0C59V00' },
   { date:'2026-12-05', brand:'CMF', type:'new', text:'（12.5 IT之家/网易/腾讯新闻多源报道·已在京东开售定价 ¥299，属已落地新品并建卡）NOTHING CMF Buds 2a 真无线降噪耳机：入门级定位，方形圆角充电盒（圆形亮面开盖旋钮+雾面磨砂/亮面高光+点阵 cmf by NOTHING 标识+挂绳孔），单耳 4.28g，橙/深灰/浅灰三色；定制 12.4mm 生物纤维单元（TPU+生物纤维复合振膜）+Dirac 专业调校+超强动态低音 2.0；最高 42dB 主动降噪（有效频宽至 2900Hz）+通透模式，4 麦+Clear Voice+抗风噪 2.0；ANC 关闭单次 8h/配 460mAh 充电盒总 35.5h，快充 10min=5.5h，蓝牙 5.4 双设备连接、IP54（盒 IPX2）、入耳检测、Nothing X App（EQ/个性化调音/查找/低延迟游戏模式，配 Nothing Phone 延迟 <110ms）', link:'https://www.163.com/dy/article/LDDHDKVI0511B8LM.html' },
