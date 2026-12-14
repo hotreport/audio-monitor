@@ -493,7 +493,7 @@ const BRANDS = [
   // —— 2026-08-14 新增：恩雅（智能乐器）——
   { name:'恩雅', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=恩雅+赛博吉他', tmall:'https://search.tmall.com/search.aspx?q=恩雅+赛博吉他', official:'https://www.enya-music.com/' }, latest:'口袋赛博吉他（山姆特供版）8.13独家进驻山姆会员商店' },
   // —— 2026-09-14 新增：安克（×飞书AI会议耳机）——
-  { name:'安克', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=安克+耳机', tmall:'https://search.tmall.com/search.aspx?q=安克+耳机', official:'https://www.anker.com/' }, latest:'Soundcore Space 2 Pro/Liberty Buds 2/AeroClip 2 美版 9.22 开售 $200/$130/$170（自研 Thus AI 芯片）+ ×飞书 AI 会议耳机 9.14京东上架 ¥1,799 + Liberty 5 Pro Max 5.22发布' },
+  { name:'安克', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=安克+耳机', tmall:'https://search.tmall.com/search.aspx?q=安克+耳机', official:'https://www.anker.com/' }, latest:'Anker Sleep 4 睡眠耳机 12.14 20:00 开售 首发价 ¥1699/首发补贴价 ¥1299 + Soundcore Space 2 Pro/Liberty Buds 2/AeroClip 2 美版 9.22 开售 $200/$130/$170（自研 Thus AI 芯片）+ ×飞书 AI 会议耳机 9.14京东上架 ¥1,799 + Liberty 5 Pro Max 5.22发布' },
   // —— 2026-09-20 新增：达尔优（A5 系列游戏耳机）——
   { name:'达尔优', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=达尔优+A5+耳机', tmall:'https://search.tmall.com/search.aspx?q=达尔优+A5+耳机', official:'https://www.dareu.com/' }, latest:'A5 系列头戴式游戏耳机 9.19 发布、9.21 20:00 全平台开售（Pro 预售 ¥369 / Max ¥459，30000mm³ 大音腔+鲸腔声学结构+自研玄听 5.1 芯片+280h 续航+三模连接）' },
   { name:'OPPO', tag:'cn', country:'中国', links:{ official:'https://www.oppo.com/cn/' }, latest:'Enco X4 旗舰真无线降噪 9.22发布 ¥1,199 首销¥1,099 9.24开售（第四代丹拿共研同轴双单元+双DAC分频+2.3Mbps全链路无损+6nm降噪芯片+AI实时翻译24语言+53h续航，柔白/粉金/钛灰）' },
@@ -678,6 +678,13 @@ const PRICE_SEARCH = {
 const PUSH_NEWS = [
   // 仅收录已落地音频新品（非促销/传闻/未发布），不限品牌，按时间从新到旧排序
   // 链接优先级：官网/公众号 > 软文 > 媒体资讯（须带图或视频，不要纯文字版）
+
+  // —— 12.14 21:00 新增1条（12.14 20:00 京东全网首发开售·首发价 ¥1699/首发补贴价 ¥1299，由 12.4 未开售 NEWS 升级建卡）：安克 Anker Sleep 4 第四代睡眠耳机 ——
+  { date:'2026-12-14', brand:'安克', type:'new', cat:'wearable',
+    title:'安克 Anker Sleep 4 睡眠耳机开售 首发补贴价 ¥1299：3 麦充电盒 360° 鼾声监测+AI 动态遮鼾+深睡级 ANC 提升 3-5dB+单耳 3g 侧睡不压耳+14.5h',
+    desc:'安克 12/14 20:00 在京东及全渠道正式开售第四代睡眠耳机 Sleep 4（12.4 开启预约，12.6 官宣正式上市并上架中国官方商城，型号 D1303），新品首发价 ¥1699、首发补贴价 ¥1299，白/蓝/粉三色：充电盒升级 3 麦融合阵列，支持 360° 鼾声拾音监测（精准识别鼾声音量与类型）+耳机端 AI 实时分析并自适应调整播放的掩蔽音频盖过鼾声起伏；针对家电嗡鸣/车流轰鸣/邻里人声等中低频噪音专项优化，平均降噪深度较上代提升 3-5dB；全新错层分压结构机身轮廓缩小 20%、避开耳朵压痛区，单耳约 3g+柔软硅胶耳塞+3D 曲面腔体，翻身侧睡不压不硌，包装附 XS-XL 五码硅胶耳塞+0-3 四码防滑耳翼自由组合；蓝牙/本地双模式：蓝牙降噪开约 8h/关约 11h、本地降噪开约 9.5h/关约 14.5h，充电盒额外约 2 次满充并支持无线充电；170+ 定制助眠音频（含 39 种冥想音频）+个性化耳鸣掩蔽与呼吸训练，支持听歌/追剧/游戏/通话。',
+    link:'https://www.163.com/dy/article/LE4OJK950511B8LM.html',
+    img:'https://cdn.shopify.com/s/files/1/0516/3761/6830/files/D1303Z21_soundcore_DTC_Rich_image_US_TD01_EN_2000_2000_V2.png?v=1796351482', scene:false },
 
   // —— 12.12 21:00 新增1条（12.12 正式开售·¥249/259/269 三档）：原道 NICEHCK B90 动圈平头耳机 ——
   { date:'2026-12-12', brand:'原道', type:'new', cat:'hifi',
@@ -1791,6 +1798,7 @@ const PUSH_NEWS = [
 
 /* ===== 完整动态列表 ===== */
 const NEWS = [
+  { date:'2026-12-14', brand:'安克', type:'new', text:'（12.14 IT之家/快科技报道·12.14 20:00 京东及全渠道正式开售，首发价 ¥1699、首发补贴价 ¥1299，已落地并建卡，替换 12.4 未开售口径简讯；安克已在 BRANDS 映射表，同步更新 latest）安克 Anker Sleep 4 睡眠耳机：白/蓝/粉三色，充电盒升级 3 麦融合阵列支持 360° 鼾声拾音监测（精准识别鼾声音量与类型）+耳机端 AI 实时分析自适应调整掩蔽音频盖过鼾声起伏；针对家电嗡鸣/车流轰鸣/邻里人声等中低频噪音专项优化，平均降噪深度较上代提升 3-5dB；错层分压结构机身轮廓缩小 20%、单耳约 3g+3D 曲面腔体，翻身侧睡不压不硌，附 XS-XL 五码硅胶耳塞+0-3 四码防滑耳翼自由组合；蓝牙/本地双模式——蓝牙降噪开约 8h/关约 11h、本地降噪开约 9.5h/关约 14.5h，充电盒额外约 2 次满充并支持无线充电；170+ 定制助眠音频（含 39 种冥想音频）+个性化耳鸣掩蔽与呼吸训练，支持听歌/追剧/游戏/通话', link:'https://www.163.com/dy/article/LE4OJK950511B8LM.html' },
   { date:'2026-12-12', brand:'原道', type:'new', text:'（12.12 IT之家/腾讯新闻/网易多源报道·NICEHCK 原道 12.12 正式开售、京东与天猫 NICEHCK 旗舰店有售，已落地并建卡）原道 NICEHCK B90 动圈平头耳机：三档定价 3.5mm 无麦 ¥249 / 3.5mm 带麦 ¥259 / 4.4mm 平衡 ¥269；14.8mm 全频动圈（镀钛球顶复合振膜+PU 柔性悬边）+CCAW 轻量高效音圈，经典 PK 开放式腔体（后腔泄压/前腔出音、导管不锈钢滤网）；UV 光固化类钢琴烤漆质感+幻彩颗粒涂层，ABS 腔体；标配双绞无氧铜镀银线+3.5mm 单端或 4.4mm 平衡、附实心与中空两种调音海绵套；阻抗 20Ω±15%、灵敏度 117±3dB/mW、频响 20Hz-20kHz、线长约 1.2m', link:'https://www.ithome.com/1/041/039.htm' },
   { date:'2026-12-11', brand:'小米', type:'new', text:'（12.11 IT时代网/腾讯新闻/什么值得买多源报道·小米智能音箱 2 Pro 已于 12.10 晚小米18发布会正式发布、12.11 中国市场正式开售，首销到手价 ¥599——由 12.3「已上架预约未开售」预告转落地；但可用配图均为发布会现场大屏照（含 xiaomi Logo/¥599 价格大字/演讲人/观众）或带品牌宣传海报，无干净官网产品图，按「无可靠配图仅记不建卡」口径处理，不入 PUSH_NEWS；小米已在 BRANDS 映射表，因仅 NEWS 未动 latest）小米 Xiaomi 智能音箱 2 Pro：球形机身+纳米级紫外光固化金属涂层与肤感保护层，深空灰/月光银/樱花粉三色，正面「陪伴屏」整机 3.95 英寸、实际显示区 2.73 英寸 480×480 不支持触控、50+ 款屏保（时钟/音乐律动/萌宠表情）；低频 20W+中高频 10W 两分频两单元合计 30W、前后双出音，获中国电子音响行业协会「金耳朵优选认证」；超级小爱专家模式支持模糊指令控家，4 麦克风+小米 Mesh 2.0 网关+红外遥控（8000+ 品牌/18 类家电）+双频 Wi-Fi 6+蓝牙 5.4+小米妙播+AirPlay 2（iPhone 隔空播放官方在列）+Type-C 音频输入，支持两台组合立体声/多台全屋分组播放，另售专用底座；首销 ¥599，主打高性价比、价格明显低于苹果 HomePod mini', link:'https://news.qq.com/rain/a/20261211A04E0G00' },
   { date:'2026-12-10', brand:'TRI', type:'new', text:'（12.10 KBEAR魁宝官方公众号报道·TRI LIMBO 凌波 12.10 上午10:30 正式开售，原价 ¥1799、首发到手 ¥1499，已落地；但官方原文配图仅为 KBEAR 品牌 Logo 与含价格/大字的首发活动海报，无干净产品图，按「无可靠配图仅记不建卡」口径处理，不入 PUSH_NEWS；TRI/KBEAR 未在 BRANDS 映射表，因仅 NEWS 未新增映射）TRI LIMBO 凌波 四单元混合入耳式 HiFi 耳机：10mm 钻石球顶动圈（低频，钻石球顶振膜大幅降低分割振动、瞬态更快、下潜回弹干净）+ 定制动铁（高频精确还原不靠提亮）+ 6mm 微型平板（中高频顺滑，兼顾动圈厚度与动铁解析）+ 8mm 骨传导振动单元（超低频体感，不增低频量感只补极低频震动与空间氛围）；铝合金底壳+锌合金面盖电镀/氧化工艺，单晶铜 3.5+4.4 二合一可换插头；原价 ¥1799、首发期（12.10 10:30-12.25）到手 ¥1499，TRI TK3+LIMBO 套餐 ¥2999（已购 TK3 可补差价），12期免息+顺丰包邮；国内外首批仅 50 套，12.15 开启巡回试听', link:'https://mp.weixin.qq.com/s?__biz=MzI4NDM4NjAzMg==&mid=2247485893&idx=1&sn=0d3ffe66e6ddad27e735443a964a62bb&chksm=ea64e832ceaa5d5fbe76b22828bbfcf50d5fed936f27410178e03f1913c82a41ef555c649567#rd' },
