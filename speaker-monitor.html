@@ -427,7 +427,7 @@ const BRANDS = [
   { name:'山灵', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=%E5%B1%B1%E7%81%B5+SM1.3R', official:'https://www.shanling.com/' }, latest:'M10 参考级便携无损播放器 11.7 SSD 蛇口音频节发布 ¥23,980（4×AK4191+4×AK4499EX 八核 DAC 模组+高通 QCS6490/Android 14+CNC 铜合金机身，预计 12 月上市）+ SM3.3 电子管流媒体一体机 双「昆仑 Pro」R2R 424 颗 0.01% 电阻+12AT7 银栅极胆输出（即将上市）+ Dynasty「王朝」旗舰耳机 ¥15,980（2027 春季） + Regal 周年版「紫辉银」11.2 全网开售 ¥4,298 首发（零售 ¥4,598，首发期至 11.15，国内限量 380 条，京东券后 ¥3,897；八单元圈铁平板入耳+钛冰花面板+4股36芯尼龙编织线+声音重新调校）+ SM50 流媒体解码前级耳放一体机 10.18 开售 首发¥2,598/零售¥2,698（ES9039Q2M+4.5英寸1080×1920竖屏+3.5mm 182mW/4.4mm 700mW@32Ω+串流/NAS/USB DAC/蓝牙5.2 LDAC+RCA/XLR+双频Wi-Fi）+ SM1.3R HD 流媒体播放一体机 10.8 开售 ¥9,698（升级 5.98 英寸 2K 屏 2560×1440+「昆仑 Pro」R2R+双 31W 环牛+双高精度时钟+4G+64G，转盘/解码/耳放/前级一体）' },
   { name:'海盗船', tag:'intl', country:'美国', links:{ official:'https://www.corsair.com/zh-cn' }, latest:'HS80 v2 MAX WIRELESS 电竞头戴 10.8 官宣即开售 $199.99（50mm 非牛顿层压振膜+PC 端杜比全景声+10mm 广播级麦+NVIDIA Broadcast+2.4G/蓝牙同时双连接+蓝牙130h/2.4G 110h 续航，钢灰）' },
   { name:'TDM', tag:'intl', country:'美国', links:{ official:'https://tdmofficial.com/' }, latest:'Neo 二合一卷折耳机 10.6 美国开售 $249（4×40mm 单元，一拧变 5W 蓝牙音箱，耳机模式 200h+/音箱 16h，电池耳垫可换，黑/白）' },
-  { name:'QCY', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=QCY+Crossky+C70', official:'https://www.qcy.com/' }, latest:'SP300 复古蓝牙音箱 12.30 京东开售 ¥649（12mm 全木制箱体+1 英寸 10W 蚕丝膜高音+3.5 英寸 30W 纤维纸中低音+独立低音被动振膜 80Hz+峰值 80W+DRC+LDAC 96kHz/24bit+双机串联立体声+20h 续航+氛围灯，奶昔白/胶卷黑）+ Crossky C70 耳夹式开放式耳机 10.6 开售 ¥399（10.8mm 动圈+8mm 压电陶瓷双单元+LDAC/Hi-Res+6麦骨声纹+50h 续航+IPX6，亮银/午夜黑）' },
+  { name:'QCY', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=QCY+Crossky+C70', official:'https://www.qcy.com/' }, latest:'Crossky C70 耳夹式开放式耳机 10.6 开售 ¥399（10.8mm 动圈+8mm 压电陶瓷双单元+LDAC/Hi-Res+6麦骨声纹+50h 续航+IPX6，亮银/午夜黑）' },
   { name:'罗技', tag:'intl', country:'瑞士', links:{ jd:'https://search.jd.com/Search?keyword=%E7%BD%97%E6%8A%80+G+PRO+X3+%E8%80%B3%E6%9C%BA', official:'https://www.logitech.com/zh-cn' }, latest:'G PRO X3 LIGHTSPEED 新一代旗舰电竞耳机 9.28 国行开售 ¥1,799（50mm PRO-G 石墨烯+48kHz/16bit 录音室级可拆麦克风+三模连接+70h 续航，黑/白/粉三色）' },
   { name:'西伯利亚', tag:'cn', country:'中国', links:{ jd:'https://search.jd.com/Search?keyword=%E8%A5%BF%E4%BC%AF%E5%88%A9%E4%BA%9A+%E8%80%B3%E6%9C%BA', official:'https://www.xiberia.net/' }, latest:'W30 高性能手游 TWS 耳机 9.23 京东独家首发 ¥299（2.4G+蓝牙6.0 双模+0.03s 低延迟+13mm 动圈+LDAC/Hi-Res 双金标+-45dB 降噪+IP67，品牌首款 TWS 游戏耳机）' },
   { name:'Apple', tag:'intl', country:'美国', links:{ official:'https://www.apple.com.cn/airpods/' }, latest:'HomePod mini 2 10.30 国行正式开售 ¥1,099（S10芯片+Wi-Fi 6E/蓝牙6.0+Sound Glow灯效+四只组全景声须配 Apple TV 4K 四代）；AirPods 5 9.18 国行开售 ¥999起（全系半入耳主动降噪较AirPods 4最高提升50%+多孔声学架构+自适应均衡；无线充电盒版¥1,149）' },
@@ -677,13 +677,6 @@ const PRICE_SEARCH = {
  * 每次新增资讯后必须自查：①配图是否与标题相关 ②是否为场景图/产品图（非Logo）
  */
 const PUSH_NEWS = [
-  // —— 12.31 14:00 新增1条（12.30 IT之家报道·QCY 复古蓝牙音箱已在京东开售 ¥649，已落地）：QCY SP300 复古蓝牙音箱 ——
-  { date:'2026-12-30', brand:'QCY', type:'new', cat:'speaker',
-    title:'QCY SP300 复古蓝牙音箱开售 ¥649：全木制箱体+80W 峰值功率+LDAC 无损+双机串联立体声+20h 续航',
-    desc:'QCY 12/30 发布并在京东开售 SP300 复古蓝牙音箱，定价 ¥649（奶昔白/胶卷黑双色）：12mm 厚全木制箱体减少共振、抑制谐振，声学配置为 1 英寸 10W 蚕丝膜高音 + 3.5 英寸 30W 纤维纸中低音 + 独立低音被动振膜（下潜至 80Hz），峰值功率 80W 并配备 DRC 动态音频调节算法；支持 LDAC 无损编解码（最高 96kHz/24bit、990kbps），可双机串联组成立体声；内置电池续航 20 小时，蓝牙/3.5mm/microSD/USB-C 多方式连接，机身下方带氛围灯，可经配套 App 自定义灯效与 EQ。',
-    link:'https://new.qq.com/rain/a/20251230A03ZNU00',
-    img:'https://inews.gtimg.com/om_bt/Oeef0iYcvm2Ai2ndd3-OjC80rpOQm_GN88Pt2y2mLATZgAA/641', scene:true, objPos:'50% 30%' },
-
   // 仅收录已落地音频新品（非促销/传闻/未发布），不限品牌，按时间从新到旧排序
   // 链接优先级：官网/公众号 > 软文 > 媒体资讯（须带图或视频，不要纯文字版）
 
@@ -1826,7 +1819,6 @@ const PUSH_NEWS = [
 /* ===== 完整动态列表 ===== */
 const NEWS = [
   { date:'2026-12-30', brand:'摩托罗拉', type:'new', text:'（12.31 13:30 IT之家报道·摩托罗拉已在国行电商上架 moto buds 2 ultra，活动价 ¥799，2027-01-07 10:00 才正式开售；该机 11.5 已全球发布，本次属国行上架、未到开售日，按「未开售仅记 NEWS 不建卡」口径不进 PUSH_NEWS；摩托罗拉/联想未在 BRANDS 主表，仅 NEWS 不动 latest）摩托罗拉 moto buds 2 ultra 真无线耳机：双 DAC 设计+11mm 动圈与动铁平衡电枢双单元，Bose SoundDesign 原声调校；支持 LHDC 5.0（24bit/192kHz）、杜比空间音频+实时头部追踪、Hi-Res Audio Wireless；3 向拾音+VPU 骨传导四麦克风降噪，Bose QuietControl 主动降噪 56dB|4.6kHz、12m/s 强风通话；IP57，本体 8.4h/含仓 37h，充电 10 分钟补超 3h；充电仓支持 USB-C 有线+Qi 磁吸无线充电。', link:'https://www.ithome.com/1/050/233.htm' },
-  { date:'2026-12-30', brand:'QCY', type:'new', text:'（12.30 IT之家/腾讯新闻报道·QCY SP300 复古蓝牙音箱已在京东开售 ¥649，已落地并建卡；QCY 已在 BRANDS 映射表，latest 已同步更新）QCY SP300 复古蓝牙音箱：12mm 全木制箱体、1 英寸 10W 蚕丝膜高音+3.5 英寸 30W 纤维纸中低音+独立低音被动振膜（下潜 80Hz）、峰值 80W+DRC 动态音频调节、LDAC 96kHz/24bit、双机串联立体声、20h 续航、蓝牙/3.5mm/microSD/USB-C、氛围灯+App 调灯效 EQ，奶昔白/胶卷黑。', link:'https://new.qq.com/rain/a/20251230A03ZNU00' },
   { date:'2026-12-30', brand:'水月雨', type:'new', text:'（12.29 晚间《明日方舟：终末地》官方宣布、12.30 12:12 IT之家报道·水月雨将推联名耳夹式无线耳机；仅「公布」无价格、无开售日、无正式产品图（配图为带联动 logo 的预告海报），按「未开售/无可靠配图仅记 NEWS」口径不建卡；水月雨已在 BRANDS，因仅 NEWS 不动 latest）《明日方舟：终末地》×水月雨联名耳夹式无线耳机：E.F.F.E.C.T. 终末地边境通讯终端主题设计、专属定制开模外仓、单向碳纤维球顶发声单元、专属定制语音；官方标注「静待揭晓」、产品监修中。', link:'https://www.ithome.com/1/049/654.htm' },
   { date:'2026-12-30', brand:'小米', type:'new', text:'（12.30 13:25 IT之家报道·小米无线领夹麦克风已在有品平台上架、售价 ¥169（一发一收）起，1.4 开启众筹；未到开售日且非耳机/音箱主品类、无干净产品图，按口径仅记 NEWS 不入 PUSH_NEWS；小米已在 BRANDS，因仅 NEWS 不动 latest）小米无线领夹麦克风：三挡 AI 降噪（过滤 20-100Hz 低频噪音）、发射器不到 10g、领夹/磁吸片/挂绳孔多种固定、独立分区按键、充电收纳盒容 2 发射器+1 接收器+磁吸片+防风毛套；发射器单次 12h/综合 36h、最远 400m、48kHz/24Bit 采样、AGC 自动增益、3.5mm 实时监听口。', link:'https://www.ithome.com/1/049/670.htm' },
   { date:'2026-12-29', brand:'华为', type:'new', text:'（12.29 10:08 华为商城开启预约·HUAWEI FreeClip 2 匠心系列「玲珑宝匣」；据 HIFI 疾风快讯 12.30 汇总：预约首日量破 3 万，价格未公布，2027-01-05 与 nova 17 系列同场发布——标准版 FreeClip 2 为 ¥1299，本次未正式开售按「未发布/不建卡」仅记 NEWS；华为已在 BRANDS，因仅 NEWS 不动 latest）华为 FreeClip 2 匠心系列「玲珑宝匣」：五种木材裁成 130 多枚木嵌片、分十层嵌套，盒盖「飞鸟缠枝」、盒底「并蒂花开」，金缃/瑞红双色，耳机本体仍为 FreeClip 2 耳夹形态。', link:'https://www.ithome.com/1/050/048.htm' },
